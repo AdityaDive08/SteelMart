@@ -1,0 +1,10 @@
+.env
+node_modules/
+vendor/
+logFiles/
+git_commands.txt
+uploads/
+steelmart_create.sql
+config/steelmart_create.sql
+config/steelmart_insert.sql
+config/steelmart_update.sql

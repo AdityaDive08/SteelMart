@@ -1,0 +1,8 @@
+{
+     "name": "aquil-project",
+     "version": "1.0.0",
+     "description": "Root project for running frontend and backend concurrently",
+     "scripts": {
+          "dev": "npx concurrently \"npm run dev --prefix Aquil-Project-Backend\" \"npm run dev:host --prefix Aquil-Project-Frontend\""
+     }
+}
